@@ -1,6 +1,6 @@
 ## Table of contents
 
-- [What's in the box ?](./)
+- [What's in the box ?](#)
   - [Commitizen](#commitizen)
   - [Commitlint](#commitlint)
 - [References](#references)
