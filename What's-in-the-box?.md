@@ -21,7 +21,7 @@
 + nestjs: [`.github/workflows/nestjs-auth-ci.yml`](../blob/main/.github/workflows/nestjs-ci.yml)
 + nestjs-auth: [`.github/workflows/nestjs-auth-ci.yml`](../blob/main/.github/workflows/nestjs-auth-ci.yml)
 
-*Senmatic PR workflow file**: [`.github/workflows/check-semantic-prs.yml`](../blob/main/.github/workflows/check-semantic-prs.yml)
+**Senmatic PR workflow file**: [`.github/workflows/check-semantic-prs.yml`](../blob/main/.github/workflows/check-semantic-prs.yml)
 
 ---
 
