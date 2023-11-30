@@ -11,7 +11,7 @@ Welcome to the nodejs-base-projects wiki!
 - Prettier
 - Husky
 - Lint-staged
-- Commitlint
+- [Commitlint](What's-in-the-box%3F#commitlint)
 - [Commitizen](What's-in-the-box%3F#commitizen)
 
 ## Useful Links
