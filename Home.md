@@ -10,7 +10,7 @@ Welcome to the nodejs-base-projects wiki!
 - ESLint
 - Prettier
 - Husky
-- Lint-staged
+- [Lint-staged](What's-in-the-box%3F#lint-staged)
 - [Commitizen](What's-in-the-box%3F#commitizen)
 - [Commitlint](What's-in-the-box%3F#commitlint)
 
