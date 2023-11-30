@@ -6,7 +6,7 @@ Welcome to the nodejs-base-projects wiki!
 
 ## [What's in the box?](What's-in-the-box%3F)
 - [Renovate](What's-in-the-box%3F#renovate)
-- [Github Action for CI](What's-in-the-box%3F#github-action)
+- [Github Actions for CI](What's-in-the-box%3F#github-actions)
 - [ESLint](What's-in-the-box%3F#eslint)
 - [Prettier](What's-in-the-box%3F#prettier)
 - [Husky](What's-in-the-box%3F#husky)
