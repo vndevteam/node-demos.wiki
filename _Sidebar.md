@@ -1,1 +1,1 @@
-- [https://github.com/vndevteam/nodejs-base-projects/wiki/What's-in-the-box%3F](What's in the box?)
+- [What's in the box?](https://github.com/vndevteam/nodejs-base-projects/wiki/What's-in-the-box%3F)
