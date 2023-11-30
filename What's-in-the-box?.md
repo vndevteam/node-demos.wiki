@@ -14,7 +14,7 @@
 + nestjs: [`package.json`](../blob/main/nestjs/package.json#L54-L61)
 + nestjs-auth: [`package.json`](../blob/main/nestjs-auth/package.json#L54-L61)
 
---
+---
 
 ### Commitizen
 
@@ -26,7 +26,7 @@ Use `git cz` instead of `git commit` to use commitizen.
 
 **Configuration file**: [`package.json`](../blob/main/package.json#L18-L20).
 
---
+---
 
 ### Commitlint
 
@@ -41,6 +41,8 @@ type(scope?): subject  #scope is optional
 ```
 
 Are you a good `commitizen`?
+
+---
 
 ## References
 - https://github.com/smarlhens/nest-boilerplate/tree/main
