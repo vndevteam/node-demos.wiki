@@ -6,6 +6,8 @@
   - [Commitlint](#commitlint)
 - [References](#references)
 
+---
+
 ### Lint-staged
 
 [Lint-staged](https://github.com/okonet/lint-staged) is a Node.js script that allows you to run arbitrary scripts against currently staged files.
