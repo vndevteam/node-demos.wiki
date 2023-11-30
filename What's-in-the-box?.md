@@ -2,7 +2,7 @@
 
 - [What's in the box ?](#)
   - [Renovate](#renovate)
-  - [Github Action](#github-action)
+  - [Github Actions](#github-actions)
   - [ESLint](#eslint)
   - [Prettier](#prettier)
   - [Husky](#husky)
