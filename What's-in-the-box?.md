@@ -5,6 +5,14 @@
   - [Commitlint](#commitlint)
 - [References](#references)
 
+### Lint-staged
+
+[Lint-staged](https://github.com/okonet/lint-staged) is a Node.js script that allows you to run arbitrary scripts against currently staged files.
+
+**Configuration file**:
++ nestjs: [`package.json`](../blob/main/nestjs/package.json#L54-L61)
++ nestjs-auth: [`package.json`](../blob/main/nestjs-auth/package.json#L54-L61)
+
 ### Commitizen
 
 [commitizen](https://github.com/commitizen/cz-cli) is a command line utility that makes it easier to create commit messages following the [conventional commit format](https://conventionalcommits.org) specification.
