@@ -19,7 +19,7 @@ Use `git cz` instead of `git commit` to use commitizen.
 
 [commitlint](https://github.com/conventional-changelog/commitlint) checks if your commit messages meet the [conventional commit format](https://conventionalcommits.org).
 
-**Configuration file**: [`commitlint.config.js`](../../../blob/main/commitlint.config.js#L1C36-L1C67).
+**Configuration file**: [`commitlint.config.js`](../blob/main/commitlint.config.js#L1C36-L1C67).
 
 In general, the pattern mostly looks like this:
 
