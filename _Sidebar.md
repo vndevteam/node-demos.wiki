@@ -1,1 +1,1 @@
-## What's in the box?
+- What's in the box?
