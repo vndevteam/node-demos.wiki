@@ -12,6 +12,6 @@ Welcome to the nodejs-base-projects wiki!
 - Husky
 - Lint-staged
 - Commitlint
-- Commitizen
+- [Commitizen](What's-in-the-box%3F#commitizen)
 
 ## Useful Links
